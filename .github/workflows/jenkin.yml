@@ -1,20 +1,17 @@
-# workflow
-# Should Have Name
+# Workflow name
 name: jenkin
 
+# Trigger
 on:
   push:
-  pull
-#jobs
-# should be inside the workflow
+  pull_request:
+
+# Jobs
 jobs:
   say-hello:
+    runs-on: ubuntu-latest
 
-    run-on: ubuntu-latest
+    # Steps
     steps:
-      - name: Say hello to new 
-      run: echo "Hello Dosto"
-
-#step
-#should be inside the job
-  
+      - name: Say hello to new
+        run: echo "Hello Dosto"
