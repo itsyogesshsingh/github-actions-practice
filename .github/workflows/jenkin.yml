@@ -1,1 +1,20 @@
+# workflow
+# Should Have Name
+name: jenkin
 
+on:
+  push:
+  pull
+#jobs
+# should be inside the workflow
+jobs:
+  say-hello:
+
+    run-on: ubuntu-latest
+    steps:
+      - name: Say hello to new 
+      run: echo "Hello Dosto"
+
+#step
+#should be inside the job
+  
