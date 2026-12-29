@@ -1,2 +1,10 @@
 # github-actions-practice
-This is github action repo
+
+## Concepts
+
+## 1. Workflows
+
+To create a github actions workflow you need a flow called `/github/workflow`
+
+
+
